@@ -1,14 +1,89 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <style>
+
+        h2{
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>index.html</title>
+    <style>
+        body {
+            font-family: monospace;
+        }
+
+        #id1 {
+            color:aqua;
+        }
+    #id2,
+    #id3 {
+        color:blue;
+
+    }
+
+    .text-bold {
+        font-weight: bold;
+    }
+    .Italic {
+        font-style: italic;
+    }
+
+    .card{
+        border: 1px solid red;
+        border-radius: 4px;
+        width: 200px;
+        text-align: center;
+    }
+    .card-name,
+    .card-profession {
+        font-weight: bold;
+}
+.card-actor .card-name{
+    color: rgb(27, 151, 97);
+}   
+.card-actress .card-name{
+    color: rgb(255, 192, 1);
+}
+
+    </style>
 </head>
 <body>
+   <h1 style="color: purple; font-family: fantasy;">
+    Welcome to my website
+</h1>
+<h2> About me</h2>
+<h3> My interest</h3>
+<h4> My skills </h4>
+<h5> My projects</h5>
+<p style="color:deeppink";>
+ Aayushka <br> Pudasaini</p>
+<a href="https.ww.google.com">Google</a>
+<img src="./images/image-1.jpg" style = "object-fit: cover;" alt= "image 1" width= "300" height ="200">
+<img src="./images/image-2.jpg" style ="object-fit: contain;" alt= "images" width= "200" height ="500">
 
-    <h1>Welcome to my website</h1>
+<p id="id1" class="text-bold Italic"> MOM  </p>
+<p id="id2" class="text-bold"> DAD</p>
+<p id="id3" class="text-bold"> Brother</p>
+
+<div class="card">
+<div class="content">
+    <p>MY FAV</p>
+    <p>PERSONS</p>
+</div>
+
+<div class="card card-actor">
+<div class="content">
+    <p class= "card-name">COOKIE:</p>
+    <p class= "card-profession">POOKIE</p>
+
+<div class="card card-actress">
+<div class="content">
+     <p class= "class-name">Aayushka:</p>
+    <p>CHOR </p>
+</div>
 
 </body>
 </html>
