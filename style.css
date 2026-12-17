@@ -1,27 +1,30 @@
+:root {
+    --dark-red: #590D22;
+    --mid-dark-red: #800F2F;
+}
 
-body {
-    font-family: Arial, sans-serif;
+
+h1{
+    color: var(--mid-dark-red);
+}
+.calendar {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 500px;
     text-align: center;
-    margin-top: 50px;
 }
 
-.social-media {
-    list-style: none;
-    padding-left: 0;
-    display: flex;
-    justify-content: center;
-    gap: 25px;
+.calendar th {
+    background-color: purple;
+    color: white;
+    padding: 12px;
 }
 
-.social-media a {
-    display: inline-block;
-    font-size: 30px;
-    color: black;
-    transition: 0.3s;
+.calendar td {
+    border: 1px solid black;
+    padding: 15px;
 }
 
-.social-media a:hover {
-    color: blue;
-    transform: scale(1.2);
+.calendar td:hover {
+    background-color: lightblue;
 }
-
