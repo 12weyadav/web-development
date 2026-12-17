@@ -1,89 +1,275 @@
+
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <style>
 
-        h2{
-            font-family: 'Courier New', Courier, monospace;
-        }
-    </style>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>index.html</title>
+    <title>My Website</title>
+
     <style>
+        :root {
+            --dark-red: #590D22;
+            --mid-dark-red: #800F2F;
+        }
+
         body {
             font-family: monospace;
         }
 
-        #id1 {
-            color:aqua;
+        h1 {
+            color: var(--mid-dark-red);
         }
-    #id2,
-    #id3 {
-        color:blue;
 
-    }
+        h2 {
+            font-family: 'Courier New', Courier, monospace;
+        }
 
-    .text-bold {
-        font-weight: bold;
-    }
-    .Italic {
-        font-style: italic;
-    }
+        #id1 {
+            color: aqua;
+        }
 
-    .card{
-        border: 1px solid red;
-        border-radius: 4px;
-        width: 200px;
-        text-align: center;
-    }
-    .card-name,
-    .card-profession {
-        font-weight: bold;
-}
-.card-actor .card-name{
-    color: rgb(27, 151, 97);
-}   
-.card-actress .card-name{
-    color: rgb(255, 192, 1);
-}
+        #id2,
+        #id3 {
+            color: blue;
+        }
 
+        .text-bold {
+            font-weight: bold;
+        }
+
+        .Italic {
+            font-style: italic;
+        }
+
+        .card {
+            border: 1px solid red;
+            border-radius: 4px;
+            width: 200px;
+            text-align: center;
+            margin: 10px;
+            padding: 10px;
+        }
+
+        .card-name,
+        .card-profession {
+            font-weight: bold;
+        }
+
+        .card-actor .card-name {
+            color: rgb(27, 151, 97);
+        }
+
+        .card-actress .card-name {
+            color: rgb(255, 192, 1);
+        }
+
+        /* Calendar CSS */
+
+        .calendar-title {
+            color: var(--mid-dark-red);
+            text-align: center;
+        }
+
+        .calendar {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+            margin: 20px auto;
+            background-color: #FFF0F3;
+        }
+
+        .calendar th {
+            background-color: var(--mid-dark-red);
+            color: white;
+            padding: 12px;
+        }
+
+        .calendar td {
+            border: 1px solid var(--dark-red);
+            padding: 15px;
+            color: var(--dark-red);
+            font-weight: bold;
+        }
+
+        .calendar td:hover {
+            background-color: lightblue;
+            cursor: pointer;
+        }
     </style>
 </head>
+
 <body>
-   <h1 style="color: purple; font-family: fantasy;">
-    Welcome to my website
-</h1>
-<h2> About me</h2>
-<h3> My interest</h3>
-<h4> My skills </h4>
-<h5> My projects</h5>
-<p style="color:deeppink";>
- Aayushka <br> Pudasaini</p>
-<a href="https.ww.google.com">Google</a>
-<img src="./images/image-1.jpg" style = "object-fit: cover;" alt= "image 1" width= "300" height ="200">
-<img src="./images/image-2.jpg" style ="object-fit: contain;" alt= "images" width= "200" height ="500">
 
-<p id="id1" class="text-bold Italic"> MOM  </p>
-<p id="id2" class="text-bold"> DAD</p>
-<p id="id3" class="text-bold"> Brother</p>
+    <h1 style="color: purple; font-family: fantasy;">
+        Welcome to my website
+    </h1>
 
-<div class="card">
-<div class="content">
-    <p>MY FAV</p>
-    <p>PERSONS</p>
-</div>
+    <h1>My Audio</h1>
 
-<div class="card card-actor">
-<div class="content">
-    <p class= "card-name">COOKIE:</p>
-    <p class= "card-profession">POOKIE</p>
+    <audio controls>
+        <source src="audio.mp4" type="audio/mp4">
+        Your browser does not support audio.
+    </audio>
 
-<div class="card card-actress">
-<div class="content">
-     <p class= "class-name">Aayushka:</p>
-    <p>CHOR </p>
-</div>
+    <h1>My First Video</h1>
+
+    <video width="500" controls>
+        <source src="video/video.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <h1>My YouTube Video</h1>
+
+    <iframe
+        width="500"
+        height="300"
+        src="https://www.youtube.com/embed/XfC6xNwHi2Q"
+        title="My YouTube Video"
+        allowfullscreen>
+    </iframe>
+
+    <h2>About me</h2>
+    <h3>My interest</h3>
+    <h4>My skills</h4>
+    <h5>My projects</h5>
+
+    <p style="color: deeppink;">
+        Aayushka <br> Pudasaini
+    </p>
+
+    <a href="https://www.google.com">Google</a>
+
+    <br><br>
+
+    <img src="./images/image-1.jpg"
+         style="object-fit: cover;"
+         alt="image 1"
+         width="300"
+         height="200">
+
+    <img src="./images/image-2.jpg"
+         style="object-fit: contain;"
+         alt="image 2"
+         width="200"
+         height="500">
+
+    <p id="id1" class="text-bold Italic">MOM</p>
+    <p id="id2" class="text-bold">DAD</p>
+    <p id="id3" class="text-bold">Brother</p>
+
+    <div class="card">
+        <div class="content">
+            <p>MY FAV</p>
+            <p>PERSONS</p>
+        </div>
+    </div>
+
+    <div class="card card-actor">
+        <div class="content">
+            <p class="card-name">COOKIE:</p>
+            <p class="card-profession">POOKIE</p>
+        </div>
+    </div>
+
+    <div class="card card-actress">
+        <div class="content">
+            <p class="card-name">Aayushka:</p>
+            <p>CHOR</p>
+        </div>
+    </div>
+
+    <!-- December 2026 Calendar -->
+
+    <h1 class="calendar-title">December 2026 Calendar</h1>
+
+    <table class="calendar">
+
+        <tr>
+            <th>Sun</th>
+            <th>Mon</th>
+            <th>Tue</th>
+            <th>Wed</th>
+            <th>Thu</th>
+            <th>Fri</th>
+            <th>Sat</th>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td></td>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+            <td>5</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+            <td>9</td>
+            <td>10</td>
+            <td>11</td>
+            <td>12</td>
+        </tr>
+
+        <tr>
+            <td>13</td>
+            <td>14</td>
+            <td>15</td>
+            <td>16</td>
+            <td>17</td>
+            <td>18</td>
+            <td>19</td>
+        </tr>
+
+        <tr>
+            <td>20</td>
+            <td>21</td>
+            <td>22</td>
+            <td>23</td>
+            <td>24</td>
+            <td>25</td>
+            <td>26</td>
+        </tr>
+
+        <tr>
+            <td>27</td>
+            <td>28</td>
+            <td>29</td>
+            <td>30</td>
+            <td>31</td>
+            <td></td>
+            <td></td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+
+    <style>
+        h1 {
+            color: rgb(139, 107, 107);
+            font-size: 50px;
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>My Name Is Hanuman</h1>
 
 </body>
 </html>
