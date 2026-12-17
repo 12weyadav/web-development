@@ -1,0 +1,27 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.social-media {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-media a {
+    display: inline-block;
+    font-size: 30px;
+    color: black;
+    transition: 0.3s;
+}
+
+.social-media a:hover {
+    color: blue;
+    transform: scale(1.2);
+}
+
